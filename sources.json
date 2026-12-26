@@ -1,0 +1,79 @@
+[
+  {
+    "name": "OpenAI News",
+    "url": "https://openai.com/news/rss.xml",
+    "lang": "en",
+    "max_items": 2,
+    "lookback_hours": 72
+  },
+  {
+    "name": "Google DeepMind",
+    "url": "https://deepmind.google/blog/rss.xml",
+    "lang": "en",
+    "max_items": 2,
+    "lookback_hours": 120
+  },
+  {
+    "name": "Google AI Blog",
+    "url": "https://blog.google/technology/ai/rss/",
+    "lang": "en",
+    "max_items": 2,
+    "lookback_hours": 120
+  },
+  {
+    "name": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/feed.xml",
+    "lang": "en",
+    "max_items": 2,
+    "lookback_hours": 120
+  },
+  {
+    "name": "The Verge AI",
+    "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+    "lang": "en",
+    "max_items": 2,
+    "lookback_hours": 72
+  },
+  {
+    "name": "MIT Technology Review AI",
+    "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+    "lang": "en",
+    "max_items": 2,
+    "lookback_hours": 120
+  },
+  {
+    "name": "TechCrunch AI",
+    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "lang": "en",
+    "max_items": 2,
+    "lookback_hours": 72
+  },
+  {
+    "name": "Simon Willison",
+    "url": "https://simonwillison.net/atom/everything/",
+    "lang": "en",
+    "max_items": 2,
+    "lookback_hours": 72
+  },
+  {
+    "name": "量子位",
+    "url": "https://www.qbitai.com/feed",
+    "lang": "zh",
+    "max_items": 2,
+    "lookback_hours": 72
+  },
+  {
+    "name": "arXiv cs.AI",
+    "url": "https://export.arxiv.org/rss/cs.AI",
+    "lang": "en",
+    "max_items": 2,
+    "lookback_hours": 72
+  },
+  {
+    "name": "arXiv cs.LG",
+    "url": "https://export.arxiv.org/rss/cs.LG",
+    "lang": "en",
+    "max_items": 2,
+    "lookback_hours": 72
+  }
+]

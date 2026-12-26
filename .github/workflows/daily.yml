@@ -1,0 +1,66 @@
+name: Daily AI Brief
+
+on:
+  schedule:
+    # UTC 23:00 = 北京时间次日 07:00
+    - cron: "0 23 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "重新生成指定日期的简报"
+        type: boolean
+        default: false
+      date:
+        description: "日期 YYYY-MM-DD（留空 = 今天，按北京时间）"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-ai-brief
+  cancel-in-progress: false
+
+jobs:
+  brief:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate and send brief
+        env:
+          FORCE: ${{ inputs.force }}
+          BRIEF_DATE: ${{ inputs.date }}
+          QQ_EMAIL: ${{ secrets.QQ_EMAIL }}
+          QQ_SMTP_CODE: ${{ secrets.QQ_SMTP_CODE }}
+          TO_EMAIL: ${{ secrets.TO_EMAIL }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          BRIEF_FOCUS: ${{ vars.BRIEF_FOCUS }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python scripts/brief.py
+
+      - name: Commit digest and mail state
+        run: |
+          if [ -z "$(git status --porcelain digests state)" ]; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add digests state
+          git commit -m "chore: AI brief $(TZ=Asia/Shanghai date +%F)"
+          git push
