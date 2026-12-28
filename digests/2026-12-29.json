@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T07:34:11+08:00",
+  "ai_used": true,
+  "model": "免费接口 openai-fast",
+  "headline": "AI安全与出口控制双轮驱动",
+  "trend": "技术落地与政策博弈同步，安全防护与成本优化成为开发者关注焦点",
+  "picks": [
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch AI",
+      "summary": "TechCrunch报道称，AI虽未导致职位荒，但正挤压初级程序员岗位，同时增加网络安全防御需求，成为2027年工人的潜在‘礼物’。",
+      "why": "揭示AI对就业结构的实际冲击，提醒开发者关注技能迁移与安全防护。",
+      "published": "2026-12-28T22:30:28+00:00"
+    },
+    {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge AI",
+      "summary": "特朗普拒签《AI出口控制现代化法案》，但允许其无签署即生效，该法案旨在限制中国获取先进AI芯片，引发外关系紧张。",
+      "why": "政策不确定性直接影响芯片供应链，开发者需关注国际规则对模型部署的影响。",
+      "published": "2026-12-28T15:13:10+00:00"
+    },
+    {
+      "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+      "url": "https://www.qbitai.com/2026/12/519915.html",
+      "source": "量子位",
+      "summary": "Google DeepMind发布公告，为Gemini模型引入专用密码分析防护措施，旨在加强AI系统的安全韧性。",
+      "why": "核心模型安全防护的技术细节，对构建可信AI应用具有指导意义。",
+      "published": "2026-12-28T07:02:16+00:00"
+    },
+    {
+      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+      "url": "https://www.qbitai.com/2026/12/519945.html",
+      "source": "量子位",
+      "summary": "量子位报道，谷歌Gemini数学能力被‘上锁’，遇特定数学规则直接拒答，引发用户对模型能力边界的讨论。",
+      "why": "揭示大模型在特定领域的限制，帮助开发者设计更符合预期的提示词。",
+      "published": "2026-12-28T07:32:44+00:00"
+    }
+  ]
+}
