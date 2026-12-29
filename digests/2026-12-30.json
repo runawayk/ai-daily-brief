@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T07:29:12+08:00",
+  "ai_used": true,
+  "model": "免费接口 openai-fast",
+  "headline": "AI 与硬件深度融合，Robotaxi 与模型更新并进",
+  "trend": "2026 年年末，AI 从模型能力向商业化、硬件落地加速转移，自动驾驶与端侧工具成为关键增长点。",
+  "picks": [
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "TechCrunch AI",
+      "summary": "XPeng CEO 预测其 humanoid 机器人业务将在 3-4 年内超越汽车业务实现盈利，标志着中国 AI 硬件产业向高利润方向转型。",
+      "why": "独立开发者可关注跨界商业模式，机器人成本与 AI 训练的实际落地路径。",
+      "published": "2026-12-29T20:15:00+00:00"
+    },
+    {
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge AI",
+      "summary": "Meta AI 主管在私下会议中称人类‘愚蠢’，并预测将出现人类不工作的后 AI 社会，引发对 AI 伦理与就业影响的热议。",
+      "why": "开发者需正视 AI 能力边界与社会责任，警惕技术炒作带来的舆险。",
+      "published": "2026-12-29T22:44:41+00:00"
+    },
+    {
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge AI",
+      "summary": "PlayStation 被指在未充分告知的情况下过去数月收集用户个人数据训练 AI，引发游戏用户隐私与平台责任的争议。",
+      "why": "提醒应用开发者在数据收集与模型训练中必须合规，避免因隐私政策被动改写带来的法律风险。",
+      "published": "2026-12-29T13:57:14+00:00"
+    },
+    {
+      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+      "url": "https://www.qbitai.com/2026/12/520014.html",
+      "source": "量子位",
+      "summary": "OpenAI 推出新功能，用户可直接用 iPhone 开发 App，进一步降低编程门槛，移动端 AI 辅助开发能力增强。",
+      "why": "独立开发者可立即尝试 iPhone 上的 AI 编程辅助，提升个人生产力与原型搭建速度。",
+      "published": "2026-12-29T04:56:02+00:00"
+    },
+    {
+      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "url": "https://www.qbitai.com/2026/12/520025.html",
+      "source": "量子位",
+      "summary": "国产视频模型 MAGI-2 开源发布，提供完整代码与权重，国产算力快速适配能力显著提升。",
+      "why": "开源视频模型的出现降低了实验成本，开发者可基于 MAGI-2 探索多模态应用新方向。",
+      "published": "2026-12-29T06:47:36+00:00"
+    },
+    {
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "source": "Simon Willison",
+      "summary": "Simon Willison 发布如何使用静态站点生成器发布 Git repos 的实践，利用 Git dumb protocol 实现只读仓库的 HTTP 托管。",
+      "why": "为开源项目提供了轻量级、零依赖的公开分享方案，降低了技术文档与代码托管的门槛。",
+      "published": "2026-12-27T12:25:25+00:00"
+    },
+    {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch AI",
+      "summary": "TechCrunch 回顾 2026 年重点报道的 AI 与科技事件，涵盖网络安全、AI、EV 与气候科技等多个热门方向。",
+      "why": "年度盘点帮助开发者快速洞察过去一年技术趋势与产业热点，为 2027 年规划提供参考。",
+      "published": "2026-12-29T23:23:56+00:00"
+    }
+  ]
+}
