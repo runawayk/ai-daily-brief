@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T07:30:30+08:00",
+  "ai_used": true,
+  "model": "免费接口 openai-fast",
+  "headline": "AI安全与行业动态：Gemini代码泄露调查与国产GPU突破",
+  "trend": "Gemini模型代码被盗 FBI 调查，凸显大模型安全风险；国产 GPU 突破显示算力国产化进程加速。",
+  "picks": [
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge AI",
+      "summary": "FBI 正调查针对 Google 的网络攻击，调查重点在于从两款新发布的 Gemini AI 模型中窃取代码的行为。事件显示顶级 AI 公司面临的真实安全威胁。",
+      "why": "提醒开发者关注模型权重和代码的安全防护，避免知识产权泄露。",
+      "published": "2026-12-30T14:28:47+00:00"
+    },
+    {
+      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+      "url": "https://www.qbitai.com/2026/12/520127.html",
+      "source": "量子位",
+      "summary": "多款国产 GPU 新品发布，开发者社区突破 100 万里程碑，标志着国内算力生态在短时间内实现了快速增长与多样化。",
+      "why": "为国产 AI 应用提供了可替代的硬件选择，降低对海外芯片的依赖。",
+      "published": "2026-12-30T11:51:56+00:00"
+    },
+    {
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "source": "Simon Willison",
+      "summary": "Simon Willison 展示了使用 OpenAI Skydive 通过语音控制 Bambu Studio 打印 3D 对象的实验，实现了类似 Tony Stark \"Jarvis\" 的交互体验。",
+      "why": "展示了 LLM 与硬件控制结合的创新玩法，激发开发者探索 AI + 物理世界的新可能性。",
+      "published": "2026-12-30T01:28:11+00:00"
+    },
+    {
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge AI",
+      "summary": "Nvidia 曾大力资助 Neocloud 初创公司（如 CoreWeave 等），但随着市场变化，这些公司在 2027 年可能面临算力租赁业务的剧烈波动和不确定性。",
+      "why": "提醒创业者和投资者关注 AI 基础设施的商业模型可持续性与生态变化。",
+      "published": "2026-12-30T13:00:00+00:00"
+    },
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch AI",
+      "summary": "TechCrunch 提供了在 Google Docs 中关闭 \"Write with Gemini\" 弹窗的具体操作方法，帮助用户摆脱 AI 推送的打扰。",
+      "why": "实用的技巧分享，提升日常工作效率，减少 AI 功能的侵入性干扰。",
+      "published": "2026-12-30T15:27:00+00:00"
+    },
+    {
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "source": "Simon Willison",
+      "summary": "Helen Toner 指出 Google 对于模型权重被盗的回应模糊，如果属实将是首例顶级 AI 公司遭此类事件，呼吁透明度。",
+      "why": "引发对 AI 公司透明度和安全治理的深思，对行业监管有示范意义。",
+      "published": "2026-12-30T12:44:22+00:00"
+    }
+  ]
+}
