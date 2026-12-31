@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T07:29:00+08:00",
+  "ai_used": true,
+  "model": "免费接口 openai-fast",
+  "headline": "AI自主创新数学 专家亦难解",
+  "trend": "AI正从辅助工具转向独立研究者，数学发现引发对AI创造力与可解释性的深思。",
+  "picks": [
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI",
+      "summary": "AI自行发现一种数学概念，即便专家也难以理解，标志着AI可能开始进行超越人类直觉的原创研究。",
+      "why": "拓展AI创造边界，警惕不可控的技术演进。",
+      "published": "2026-12-31T19:27:58+00:00"
+    },
+    {
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "url": "https://www.qbitai.com/2026/12/520277.html",
+      "source": "量子位",
+      "summary": "公开发布具身模型，在200+任务中实现零样本泛化，效率较GPT-Ada提升89倍，展现强大的跨领域适应能力。",
+      "why": "具身AI实现重大突破，低成本泛化潜力巨大。",
+      "published": "2026-12-31T03:41:23+00:00"
+    },
+    {
+      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+      "url": "https://www.qbitai.com/2026/12/520260.html",
+      "source": "量子位",
+      "summary": "Day 0即支持Sand.ai最新MAGI-2模型本地部署，显著加速AI视频创作技术从实验走向生产环境的落地。",
+      "why": "降低门槛，助力内容创作者高效使用前沿模型。",
+      "published": "2026-12-31T03:16:53+00:00"
+    },
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face Blog",
+      "summary": "发布Agentic Resource Discovery 1.0和Banyan，旨在让AI代理能够直接连接和利用全球开放数据资源。",
+      "why": "打破数据孤岛，提升代理的信息获取与推理能力。",
+      "published": "2026-12-30T00:00:00+00:00"
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind",
+      "summary": "DeepMind针对Gemini模型推出专门的密码分析防护，增强大模型在安全和对抗场景下的鲁棒性。",
+      "why": "安全防护跟进，保障生成式AI的可信部署。",
+      "published": "2026-12-27T14:50:31+00:00"
+    }
+  ]
+}
