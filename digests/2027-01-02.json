@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T07:28:24+08:00",
+  "ai_used": true,
+  "model": "免费接口 openai-fast",
+  "headline": "Plaud 数据泄露暴露用户私密录音",
+  "trend": "AI硬件安全风险凸显，用户数据隐私保护成为新焦点",
+  "picks": [
+    {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge AI",
+      "summary": "Plaud AI 语音记录器确认数据泄露，黑客获取用户完整录音、转录及AI摘要。该品牌作为独立AI硬件热门品牌，此次泄露涉及真实数据访问。",
+      "why": "提醒开发者重视边缘设备数据安全与用户隐私合规",
+      "published": "2027-01-01T21:08:31+00:00"
+    },
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge AI",
+      "summary": "Anthropic 承认长达两年错误发送 Claude 聊天标题和位置数据给第三方欺诈防平台 Sift。公司声称意外发送，数据量超出必要范围。",
+      "why": "凸显大模型供应链数据泄露风险与第三方共享的监管挑战",
+      "published": "2027-01-01T16:56:47+00:00"
+    },
+    {
+      "title": "unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "source": "Simon Willison",
+      "summary": "Pooya Parsa 发布 unkernel 项目，声称是可在 WebAssembly 中运行的真实 Linux 内核。继 Nitro、H3 等项目后的新开源举措。",
+      "why": "为 Web 中原生运行完整内核提供新可能，对云原边计算有启发",
+      "published": "2026-12-31T23:47:39+00:00"
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "summary": "Google DeepMind 推出 AI 代理内置安全监督机制，提供实时安全评估。旨在解决自主代理部署过程中的安全风险。",
+      "why": "为 AI 代理落地提供关键安全基础设施，提升可信度",
+      "published": "2026-12-22T14:02:46+00:00"
+    },
+    {
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
+      "url": "https://www.qbitai.com/2026/12/520408.html",
+      "source": "量子位",
+      "summary": "量子位报道具身大模型在多元行业作业任务中的广泛应用潜力，模型能力正向新领域延伸。",
+      "why": "展示具身智能跨行业渗透的广阔前景",
+      "published": "2026-12-31T08:16:03+00:00"
+    }
+  ]
+}
